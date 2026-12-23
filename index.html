@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>دليل الموردين الأوروبيين وخدمات الاستيراد</title>
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Google Font: Cairo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            cairo: ['Cairo', 'sans-serif'],
+          },
+        }
+      }
+    }
+  </script>
+  <style>
+    body {
+      font-family: 'Cairo', sans-serif;
+    }
+  </style>
+</head>
+<body class="bg-slate-950 text-slate-100 min-h-screen selection:bg-emerald-500/30 selection:text-emerald-200">
+
+  <!-- Sticky Navigation Bar -->
+  <nav class="sticky top-0 z-40 bg-slate-950/85 backdrop-blur-md border-b border-slate-800/80">
+    <div class="max-w-6xl mx-auto px-4 py-3 flex flex-wrap items-center justify-between gap-3">
+      <div class="flex items-center gap-2">
+        <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-emerald-500 to-teal-600 flex items-center justify-center text-slate-950 font-black text-lg shadow-lg shadow-emerald-900/40">
+          م
+        </div>
+        <span class="font-extrabold text-white text-sm sm:text-base tracking-tight">دليل استيراد الماشية 2027</span>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-1.5 sm:gap-2 text-xs sm:text-sm font-semibold">
+        <a href="#authorities" class="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition">الجهات الرسمية</a>
+        <a href="#associations" class="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition">الجمعيات</a>
+        <a href="#fairs" class="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition">المعارض</a>
+        <a href="#email-template" class="px-3 py-1.5 rounded-lg text-slate-300 hover:text-white hover:bg-slate-800 transition">نموذج الإيميل</a>
+        <a href="#services" class="px-3 py-1.5 rounded-lg text-amber-400 hover:text-amber-300 hover:bg-amber-500/10 transition">خدماتي</a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- 1. Header & Hero Section -->
+  <header class="relative overflow-hidden bg-gradient-to-b from-emerald-950/70 via-slate-950 to-slate-950 border-b border-slate-800/80">
+    <!-- Subtle decorative glow -->
+    <div class="absolute top-0 left-1/2 -translate-x-1/2 w-[40rem] h-[18rem] bg-emerald-500/10 blur-3xl rounded-full pointer-events-none"></div>
+
+    <div class="relative max-w-5xl mx-auto px-4 py-14 md:py-20 text-center">
+      <span class="inline-flex items-center gap-2 bg-emerald-500/10 text-emerald-400 border border-emerald-500/30 rounded-full px-4 py-1.5 text-xs sm:text-sm font-bold mb-6">
+        <span>🇪🇺</span>
+        <span>دليل عملي ومحدث لموسم 2027</span>
+        <span>🇲🇦</span>
+      </span>
+
+      <h1 class="text-3xl sm:text-4xl md:text-5xl font-black text-white mb-5 leading-tight">
+        دليل الموردين الأوروبيين <span class="text-transparent bg-clip-text bg-gradient-to-l from-emerald-400 to-amber-300">وخدمات الاستيراد</span>
+      </h1>
+
+      <p class="text-slate-300 max-w-2xl mx-auto text-base sm:text-lg leading-relaxed mb-8">
+        كل المصالح البيطرية الرسمية، جمعيات مربي السلالات، المعارض الدولية، ونموذج المراسلة الجاهز — بالإضافة إلى خدمات الاستشارة، دراسة الجدوى، ومرافقة ملفات ONSSA.
+      </p>
+
+      <div class="flex flex-wrap justify-center gap-3 sm:gap-4">
+        <button onclick="openContactModal()" class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold px-6 py-3.5 rounded-2xl shadow-lg shadow-emerald-900/50 transition transform active:scale-95">
+          <span>💬</span>
+          <span>تواصل عبر واتساب: <span dir="ltr">0678912849</span></span>
+        </button>
+        <a href="#services" class="inline-flex items-center gap-2 bg-slate-800 hover:bg-slate-700 text-amber-300 border border-slate-700 font-bold px-6 py-3.5 rounded-2xl transition">
+          <span>📋</span>
+          <span>اكتشف خدماتي الاستشارية</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="max-w-6xl mx-auto px-4 py-12 space-y-16">
+
+    <!-- 2. Section 1: Ministries & Veterinary Authorities -->
+    <section id="authorities" class="scroll-mt-20">
+      <div class="flex items-center gap-3 mb-6">
+        <span class="w-9 h-9 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 font-black flex items-center justify-center">1</span>
+        <div>
+          <h2 class="text-2xl font-extrabold text-white">المصالح البيطرية ووزارات الفلاحة الرسمية</h2>
+          <p class="text-slate-400 text-sm">للتأكد من لائحة المصدّرين المرخصين والشروط الصحية المعتمدة قبل أي صفقة.</p>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 gap-5">
+        <div class="bg-slate-900/90 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-6 transition shadow-sm">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-lg font-bold text-white">🇲🇦 المغرب — ONSSA</h3>
+            <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20">المرجع الأساسي</span>
+          </div>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            المكتب الوطني للسلامة الصحية للمنتجات الغذائية: المرجع الأساسي للتحقق من لائحة البلدان المفتوحة بيطرياً، القيود الصحية المؤقتة، والموافقة القبلية لكوري الحجر الصحي.
+          </p>
+        </div>
+
+        <div class="bg-slate-900/90 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-6 transition shadow-sm">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-lg font-bold text-white">🇵🇹 البرتغال — DGAV</h3>
+            <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-slate-800 text-slate-300">عجول التسمين</span>
+          </div>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            المديرية العامة للأغذية والبيطرة: المسؤولة عن البروتوكولات الصحية الثنائية (Mod. 1152/DGAV) وتراخيص تصدير عجول التسمين واللحم نحو المغرب.
+          </p>
+        </div>
+
+        <div class="bg-slate-900/90 border border-slate-800 hover:border-amber-500/50 rounded-2xl p-6 transition shadow-sm">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-lg font-bold text-white">🇪🇸 إسبانيا — CEXGAN</h3>
+            <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-amber-500/10 text-amber-400 border border-amber-500/20">تحقق مناطقي</span>
+          </div>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            منصة التصدير البيطري التابعة لوزارة الفلاحة الإسبانية: للتأكد من خلو الضيعة من الأمراض الحيوانية والقيود المناطقية المؤقتة قبل الشحن.
+          </p>
+        </div>
+
+        <div class="bg-slate-900/90 border border-slate-800 hover:border-emerald-500/50 rounded-2xl p-6 transition shadow-sm">
+          <div class="flex items-center justify-between mb-3">
+            <h3 class="text-lg font-bold text-white">🇫🇷 فرنسا — بوابة Expadon</h3>
+            <span class="text-xs font-bold px-2.5 py-1 rounded-full bg-slate-800 text-slate-300">لحم وحليب</span>
+          </div>
+          <p class="text-slate-400 text-sm leading-relaxed">
+            بوابة وزارة الفلاحة والسيادة الغذائية الفرنسية الخاصة بالشواهد الصحية الرسمية وشروط تصدير الماشية الحية نحو دول خارج الاتحاد الأوروبي.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. Section 2: Breeders' Associations & Federations -->
+    <section id="associations" class="scroll-mt-20">
+      <div class="flex items-center gap-3 mb-6">
+        <span class="w-9 h-9 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 font-black flex items-center justify-center">2</span>
+        <div>
+          <h2 class="text-2xl font-extrabold text-white">جمعيات المربين واتحادات السلالات</h2>
+          <p class="text-slate-400 text-sm">للتواصل المباشر مع الضيعات والتعاونيات الأوروبية بدون وسطاء.</p>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-4">
+        <a href="https://www.charolais.fr" target="_blank" rel="noopener noreferrer" class="group bg-slate-900 border border-slate-800 hover:border-emerald-500 rounded-2xl p-5 transition flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-slate-400">🇫🇷 فرنسا • سلالة اللحم</span>
+            <h3 class="text-lg font-bold text-white mt-1 group-hover:text-emerald-400 transition">Charolais</h3>
+          </div>
+          <p class="text-emerald-400 text-sm font-semibold mt-4 flex items-center justify-between" dir="ltr">
+            <span>charolais.fr</span>
+            <span class="text-slate-500 group-hover:text-emerald-400">↗</span>
+          </p>
+        </a>
+
+        <a href="https://www.limousin.org" target="_blank" rel="noopener noreferrer" class="group bg-slate-900 border border-slate-800 hover:border-emerald-500 rounded-2xl p-5 transition flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-slate-400">🇫🇷 فرنسا • سلالة اللحم</span>
+            <h3 class="text-lg font-bold text-white mt-1 group-hover:text-emerald-400 transition">Limousin</h3>
+          </div>
+          <p class="text-emerald-400 text-sm font-semibold mt-4 flex items-center justify-between" dir="ltr">
+            <span>limousin.org</span>
+            <span class="text-slate-500 group-hover:text-emerald-400">↗</span>
+          </p>
+        </a>
+
+        <a href="https://www.montbeliarde.org" target="_blank" rel="noopener noreferrer" class="group bg-slate-900 border border-slate-800 hover:border-emerald-500 rounded-2xl p-5 transition flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-slate-400">🇫🇷 فرنسا • حليب ولحم</span>
+            <h3 class="text-lg font-bold text-white mt-1 group-hover:text-emerald-400 transition">Montbéliarde</h3>
+          </div>
+          <p class="text-emerald-400 text-sm font-semibold mt-4 flex items-center justify-between" dir="ltr">
+            <span>montbeliarde.org</span>
+            <span class="text-slate-500 group-hover:text-emerald-400">↗</span>
+          </p>
+        </a>
+
+        <a href="https://www.primholstein.com" target="_blank" rel="noopener noreferrer" class="group bg-slate-900 border border-slate-800 hover:border-emerald-500 rounded-2xl p-5 transition flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-slate-400">🇫🇷 فرنسا • سلالة الحليب</span>
+            <h3 class="text-lg font-bold text-white mt-1 group-hover:text-emerald-400 transition">Prim'Holstein</h3>
+          </div>
+          <p class="text-emerald-400 text-sm font-semibold mt-4 flex items-center justify-between" dir="ltr">
+            <span>primholstein.com</span>
+            <span class="text-slate-500 group-hover:text-emerald-400">↗</span>
+          </p>
+        </a>
+
+        <a href="https://www.hbbbb.be" target="_blank" rel="noopener noreferrer" class="group bg-slate-900 border border-slate-800 hover:border-emerald-500 rounded-2xl p-5 transition flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-slate-400">🇧🇪 بلجيكا • تسمين</span>
+            <h3 class="text-lg font-bold text-white mt-1 group-hover:text-emerald-400 transition">Blanc Bleu Belge</h3>
+          </div>
+          <p class="text-emerald-400 text-sm font-semibold mt-4 flex items-center justify-between" dir="ltr">
+            <span>hbbbb.be</span>
+            <span class="text-slate-500 group-hover:text-emerald-400">↗</span>
+          </p>
+        </a>
+
+        <a href="https://www.crv4all.com" target="_blank" rel="noopener noreferrer" class="group bg-slate-900 border border-slate-800 hover:border-emerald-500 rounded-2xl p-5 transition flex flex-col justify-between">
+          <div>
+            <span class="text-xs font-bold text-slate-400">🇳🇱 هولندا • تحسين وراثي</span>
+            <h3 class="text-lg font-bold text-white mt-1 group-hover:text-emerald-400 transition">CRV Netherlands</h3>
+          </div>
+          <p class="text-emerald-400 text-sm font-semibold mt-4 flex items-center justify-between" dir="ltr">
+            <span>crv4all.com</span>
+            <span class="text-slate-500 group-hover:text-emerald-400">↗</span>
+          </p>
+        </a>
+
+        <a href="https://www.rind-schwein.de" target="_blank" rel="noopener noreferrer" class="group bg-slate-900 border border-slate-800 hover:border-emerald-500 rounded-2xl p-5 transition flex flex-col justify-between sm:col-span-2 lg:col-span-1">
+          <div>
+            <span class="text-xs font-bold text-slate-400">🇩🇪 ألمانيا • اتحاد المربين</span>
+            <h3 class="text-lg font-bold text-white mt-1 group-hover:text-emerald-400 transition">BRS Germany</h3>
+          </div>
+          <p class="text-emerald-400 text-sm font-semibold mt-4 flex items-center justify-between" dir="ltr">
+            <span>rind-schwein.de</span>
+            <span class="text-slate-500 group-hover:text-emerald-400">↗</span>
+          </p>
+        </a>
+      </div>
+    </section>
+
+    <!-- 4. Section 3: Major International Agricultural Fairs -->
+    <section id="fairs" class="scroll-mt-20">
+      <div class="flex items-center gap-3 mb-6">
+        <span class="w-9 h-9 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 font-black flex items-center justify-center">3</span>
+        <div>
+          <h2 class="text-2xl font-extrabold text-white">المعارض الفلاحية الكبرى</h2>
+          <p class="text-slate-400 text-sm">للقاء المصدّرين الحقيقيين ومربي السلالات وجهاً لوجه.</p>
+        </div>
+      </div>
+
+      <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 text-center hover:border-amber-500/40 transition">
+          <div class="text-3xl mb-3">🇲🇦</div>
+          <h3 class="text-lg font-extrabold text-white">SIAM Meknes</h3>
+          <p class="text-slate-400 text-sm mt-1.5">الملتقى الدولي للفلاحة بمكناس</p>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 text-center hover:border-emerald-500/40 transition">
+          <div class="text-3xl mb-3">🇫🇷</div>
+          <h3 class="text-lg font-extrabold text-white">SIA Paris</h3>
+          <p class="text-slate-400 text-sm mt-1.5">المعرض الدولي للفلاحة بباريس</p>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 text-center hover:border-emerald-500/40 transition">
+          <div class="text-3xl mb-3">🇫🇷</div>
+          <h3 class="text-lg font-extrabold text-white">SPACE Rennes</h3>
+          <p class="text-slate-400 text-sm mt-1.5">معرض تربية الماشية بمدينة رين</p>
+        </div>
+
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 text-center hover:border-emerald-500/40 transition">
+          <div class="text-3xl mb-3">🇩🇪</div>
+          <h3 class="text-lg font-extrabold text-white">EuroTier Germany</h3>
+          <p class="text-slate-400 text-sm mt-1.5">أكبر معرض عالمي لتربية الماشية</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Section 4: Professional Email Template -->
+    <section id="email-template" class="scroll-mt-20">
+      <div class="flex flex-wrap items-center justify-between gap-4 mb-6">
+        <div class="flex items-center gap-3">
+          <span class="w-9 h-9 rounded-xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 font-black flex items-center justify-center">4</span>
+          <div>
+            <h2 class="text-2xl font-extrabold text-white">نموذج إيميل احترافي بالإنجليزية</h2>
+            <p class="text-slate-400 text-sm">جاهز للنسخ والإرسال المباشر للموردين والجمعيات في أوروبا.</p>
+          </div>
+        </div>
+        <button onclick="copyEmail()" id="copyEmailBtn" class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold text-sm px-5 py-2.5 rounded-xl transition active:scale-95 shadow-md shadow-emerald-950">
+          <span>📋</span>
+          <span>نسخ الإيميل</span>
+        </button>
+      </div>
+
+      <div class="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden shadow-lg">
+        <div class="bg-slate-800/80 px-5 py-3 border-b border-slate-700/70 flex items-center justify-between text-xs sm:text-sm" dir="ltr">
+          <span class="text-slate-300 font-semibold"><span class="text-slate-400">Subject:</span> Cattle Import Inquiry – Morocco (2027 Quota)</span>
+          <span class="text-emerald-400 font-bold hidden sm:inline">EN Template</span>
+        </div>
+        <div class="p-6 text-left" dir="ltr">
+          <pre id="emailText" class="text-slate-200 text-sm whitespace-pre-wrap font-sans leading-relaxed">Subject: Cattle Import Inquiry – Morocco (2027 Quota)
+
+Good morning,
+
+I hope this email finds you well.
+
+I am an agricultural and livestock import consultant based in Morocco. I assist local investors, cooperatives, and feedlots in sourcing cattle from Europe and managing all regulatory and veterinary procedures (ONSSA, PortNet, and quarantine compliance).
+
+Ahead of the 2027 import season, we are currently structuring our files, preparing our approved quarantine facilities, and establishing solid partnerships with reliable and licensed European exporters.
+
+We are interested in:
+1. Feeder calves / young bulls (males) for fattening (e.g., Charolais, Limousin, BBB, or crossbreds).
+2. Pregnant dairy heifers (females) for milk production and breeding (e.g., Holstein, Montbéliarde).
+
+Could you please confirm your export license status for Morocco and share the following details:
+- Available breeds, categories, and approximate live weights.
+- Minimum order quantity (MOQ) per shipment.
+- Indicative price ranges (EXW farm or FOB/CIF Morocco).
+- Compliance with the official bilateral sanitary protocol approved by ONSSA.
+
+Looking forward to your reply and potential collaboration.
+
+Best regards,
+[Your Full Name]
+Livestock Import Consultant – Morocco
+Phone / WhatsApp: +212 678 912 849</pre>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. Section 5: My Consulting Services -->
+    <section id="services" class="scroll-mt-20">
+      <div class="flex items-center gap-3 mb-8">
+        <span class="w-9 h-9 rounded-xl bg-amber-500/15 border border-amber-500/30 text-amber-400 font-black flex items-center justify-center">5</span>
+        <div>
+          <h2 class="text-2xl font-extrabold text-white">خدماتي الاستشارية ودراسة المشاريع</h2>
+          <p class="text-slate-400 text-sm">باقات عملية لتأمين مشروعك وتفادي أي بلوكاج إداري أو خسارة مالية.</p>
+        </div>
+      </div>
+
+      <div class="grid md:grid-cols-3 gap-6 items-stretch">
+        <!-- Service 1 -->
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col hover:border-slate-700 transition">
+          <div class="mb-4">
+            <span class="text-xs font-bold text-slate-400 bg-slate-800 px-3 py-1 rounded-full">مكالمة مباشرة • 45 دقيقة</span>
+          </div>
+          <h3 class="text-xl font-extrabold text-white mb-2">استشارة إرشادية سريعة</h3>
+          <p class="text-amber-400 font-black text-2xl mb-5">300 – 500 درهم</p>
+          <ul class="text-slate-300 text-sm space-y-3 mb-8 flex-1">
+            <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span><span>مكالمة مباشرة (هاتف / واتساب) لمدة 45 دقيقة.</span></li>
+            <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span><span>الإجابة عن أسئلة المساطر (ONSSA / PortNet).</span></li>
+            <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span><span>تحديد السلالة المناسبة وحسبة تقريبية للمشروع.</span></li>
+          </ul>
+          <button onclick="openContactModal('استشارة إرشادية سريعة (300 - 500 درهم)')" class="w-full bg-slate-800 hover:bg-emerald-600 text-white font-bold py-3 rounded-xl transition">
+            احجز استشارتك الآن
+          </button>
+        </div>
+
+        <!-- Service 2 (Featured) -->
+        <div class="relative bg-gradient-to-b from-emerald-950/90 to-slate-900 border-2 border-emerald-500 rounded-2xl p-6 flex flex-col shadow-xl shadow-emerald-950/60">
+          <div class="mb-4 flex items-center justify-between">
+            <span class="text-xs font-black text-slate-950 bg-emerald-400 px-3 py-1 rounded-full">الأكثر طلباً</span>
+            <span class="text-xs font-bold text-emerald-300">خطة متكاملة</span>
+          </div>
+          <h3 class="text-xl font-extrabold text-white mb-2">دراسة جدوى وتخطيط شحنة</h3>
+          <p class="text-emerald-400 font-black text-2xl mb-5">1,500 – 2,500 درهم</p>
+          <ul class="text-slate-200 text-sm space-y-3 mb-8 flex-1">
+            <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span><span>حساب التكلفة الدقيقة للرأس بالدرهم واصل للكوري.</span></li>
+            <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span><span>خطة الحجر الصحي (Quarantaine) وتكاليف العلف.</span></li>
+            <li class="flex items-start gap-2"><span class="text-emerald-400 font-bold">✓</span><span>التوجيه في التفاوض مع الموردين الأوروبيين.</span></li>
+          </ul>
+          <button onclick="openContactModal('دراسة جدوى وتخطيط شحنة (1,500 - 2,500 درهم)')" class="w-full bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold py-3 rounded-xl transition shadow-lg shadow-emerald-900/40">
+            اطلب دراسة مشروعك
+          </button>
+        </div>
+
+        <!-- Service 3 -->
+        <div class="bg-slate-900 border border-slate-800 rounded-2xl p-6 flex flex-col hover:border-amber-500/40 transition">
+          <div class="mb-4">
+            <span class="text-xs font-bold text-amber-300 bg-amber-500/10 border border-amber-500/20 px-3 py-1 rounded-full">مرافقة شاملة</span>
+          </div>
+          <h3 class="text-xl font-extrabold text-white mb-2">مرافقة وتوجيه مستمر</h3>
+          <p class="text-amber-400 font-black text-2xl mb-5">3,000 – 6,000 درهم</p>
+          <ul class="text-slate-300 text-sm space-y-3 mb-8 flex-1">
+            <li class="flex items-start gap-2"><span class="text-amber-400 font-bold">✓</span><span>مرافقة إعداد ملف ONSSA وكوري الحجر الصحي.</span></li>
+            <li class="flex items-start gap-2"><span class="text-amber-400 font-bold">✓</span><span>متابعة أول شحنة حتى الاستقرار داخل الضيعة.</span></li>
+            <li class="flex items-start gap-2"><span class="text-amber-400 font-bold">✓</span><span>دعم فني وإداري متواصل طوال فترة الحجر.</span></li>
+          </ul>
+          <button onclick="openContactModal('مرافقة وتوجيه مستمر (3,000 - 6,000 درهم)')" class="w-full bg-slate-800 hover:bg-amber-500 hover:text-slate-950 text-white font-bold py-3 rounded-xl transition">
+            تواصل للمرافقة
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. Section 6: Direct WhatsApp CTA Card -->
+    <section class="bg-gradient-to-l from-emerald-900 via-teal-900 to-slate-900 border border-emerald-500/30 rounded-3xl p-8 sm:p-10 text-center shadow-2xl">
+      <div class="inline-flex items-center justify-center w-14 h-14 rounded-2xl bg-emerald-500/20 border border-emerald-400/30 text-3xl mb-4">
+        💬
+      </div>
+      <h2 class="text-2xl sm:text-3xl font-black text-white mb-3">
+        بغيتي دير دراسة لمشروعك أو تواصل مباشر؟
+      </h2>
+      <p class="text-emerald-100/90 max-w-xl mx-auto mb-6 text-sm sm:text-base leading-relaxed">
+        تواصل معايا مباشرة عبر الواتساب أو الهاتف لتحديد موعد ومناقشة تفاصيل مشروعك (استيراد، تسمين، أو تجهيز كوري الحجر الصحي).
+      </p>
+
+      <div class="inline-flex items-center gap-3 bg-slate-950/70 border border-emerald-500/40 rounded-2xl px-6 py-3 mb-7">
+        <span class="text-2xl sm:text-3xl font-black text-amber-300 tracking-wider" dir="ltr">0678912849</span>
+        <button onclick="copyPhone()" id="copyPhoneBtn" class="bg-slate-800 hover:bg-slate-700 text-emerald-300 text-xs font-bold px-3 py-1.5 rounded-lg transition">
+          نسخ الرقم
+        </button>
+      </div>
+
+      <div class="flex flex-wrap justify-center gap-3">
+        <a href="https://wa.me/212678912849" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-black px-8 py-3.5 rounded-2xl shadow-lg transition transform active:scale-95">
+          <span>فتح محادثة واتساب</span>
+          <span>↗</span>
+        </a>
+        <button onclick="openContactModal()" class="inline-flex items-center gap-2 bg-white/10 hover:bg-white/20 text-white border border-white/20 font-bold px-6 py-3.5 rounded-2xl transition">
+          <span>تفاصيل التواصل</span>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="border-t border-slate-800/80 py-8 text-center text-slate-500 text-sm">
+    <p>© 2026 دليل الموردين الأوروبيين وخدمات الاستيراد — جميع الحقوق محفوظة.</p>
+  </footer>
+
+  <!-- Contact Modal -->
+  <div id="contactModal" class="fixed inset-0 z-50 hidden items-center justify-center bg-slate-950/80 backdrop-blur-sm p-4">
+    <div class="bg-slate-900 border border-slate-700 rounded-3xl max-w-md w-full p-6 shadow-2xl relative">
+      <button onclick="closeContactModal()" aria-label="إغلاق" class="absolute top-4 left-4 w-8 h-8 rounded-full bg-slate-800 hover:bg-slate-700 text-slate-300 flex items-center justify-center font-bold">
+        ✕
+      </button>
+
+      <div class="text-center mb-5">
+        <div class="w-12 h-12 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 text-2xl flex items-center justify-center mx-auto mb-3">
+          📞
+        </div>
+        <h3 class="text-xl font-black text-white">تواصل عبر واتساب</h3>
+        <p id="modalServiceLabel" class="text-emerald-400 text-xs font-bold mt-1">استشارة ودراسة مشاريع الاستيراد</p>
+      </div>
+
+      <div class="bg-slate-950 border border-slate-800 rounded-2xl p-4 text-center mb-5">
+        <p class="text-xs text-slate-400 mb-1">رقم الهاتف والواتساب المباشر:</p>
+        <p class="text-2xl font-black text-amber-300 tracking-wider" dir="ltr">0678912849</p>
+      </div>
+
+      <div class="flex flex-col gap-2.5">
+        <a id="modalWhatsappLink" href="https://wa.me/212678912849" target="_blank" rel="noopener noreferrer" class="w-full text-center bg-emerald-500 hover:bg-emerald-400 text-slate-950 font-extrabold py-3 rounded-xl transition">
+          إرسال رسالة على واتساب ↗
+        </a>
+        <button onclick="copyPhone('modalCopyBtn')" id="modalCopyBtn" class="w-full bg-slate-800 hover:bg-slate-700 text-white font-bold py-3 rounded-xl transition">
+          نسخ الرقم (0678912849)
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-50 hidden bg-emerald-500 text-slate-950 font-extrabold text-sm px-5 py-2.5 rounded-xl shadow-xl">
+    تم النسخ بنجاح ✅
+  </div>
+
+  <script>
+    /**
+     * Copy text reliably using a temporary textarea and document.execCommand('copy')
+     * so it works smoothly inside sandboxed iFrames as well as standard browsers.
+     */
+    function copyToClipboard(text, onSuccess) {
+      try {
+        const temp = document.createElement('textarea');
+        temp.value = text;
+        temp.setAttribute('readonly', '');
+        temp.style.position = 'absolute';
+        temp.style.left = '-9999px';
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand('copy');
+        document.body.removeChild(temp);
+        if (typeof onSuccess === 'function') onSuccess();
+        showToast('تم النسخ بنجاح ✅');
+      } catch (err) {
+        showToast('تعذر النسخ، يرجى النسخ يدوياً');
+      }
+    }
+
+    function showToast(message) {
+      const toast = document.getElementById('toast');
+      toast.textContent = message;
+      toast.classList.remove('hidden');
+      clearTimeout(window.__toastTimer);
+      window.__toastTimer = setTimeout(() => {
+        toast.classList.add('hidden');
+      }, 2200);
+    }
+
+    function copyEmail() {
+      const emailText = document.getElementById('emailText').innerText;
+      const btn = document.getElementById('copyEmailBtn');
+      copyToClipboard(emailText, () => {
+        btn.innerHTML = '<span>✅</span><span>تم النسخ</span>';
+        setTimeout(() => {
+          btn.innerHTML = '<span>📋</span><span>نسخ الإيميل</span>';
+        }, 2000);
+      });
+    }
+
+    function copyPhone(buttonId = 'copyPhoneBtn') {
+      const btn = document.getElementById(buttonId);
+      const originalText = btn ? btn.innerText : '';
+      copyToClipboard('0678912849', () => {
+        if (btn) {
+          btn.innerText = 'تم النسخ ✅';
+          setTimeout(() => {
+            btn.innerText = originalText;
+          }, 2000);
+        }
+      });
+    }
+
+    function openContactModal(serviceName) {
+      const modal = document.getElementById('contactModal');
+      const label = document.getElementById('modalServiceLabel');
+      const waLink = document.getElementById('modalWhatsappLink');
+
+      if (serviceName) {
+        label.textContent = serviceName;
+        const msg = encodeURIComponent('السلام عليكم، أريد الاستفسار عن: ' + serviceName);
+        waLink.href = 'https://wa.me/212678912849?text=' + msg;
+      } else {
+        label.textContent = 'استشارة ودراسة مشاريع الاستيراد';
+        waLink.href = 'https://wa.me/212678912849';
+      }
+
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeContactModal() {
+      const modal = document.getElementById('contactModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // Close modal when clicking outside the dialog card
+    document.getElementById('contactModal').addEventListener('click', function (e) {
+      if (e.target === this) {
+        closeContactModal();
+      }
+    });
+  </script>
+</body>
+</html>
